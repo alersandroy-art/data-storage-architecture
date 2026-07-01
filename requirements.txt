@@ -1,0 +1,8 @@
+# Клиент OpenAI для работы с Embedding API
+openai
+# Загрузка переменных из файла .env
+python-dotenv
+# Клиент векторной базы Pinecone
+pinecone
+# Библиотека для Telegram-бота
+pytelegrambotapi
